@@ -2,7 +2,7 @@
 
 **SPRINT 1:** Programación Estructurada - Objetivo 1 y objetivo 2 
 
-BOLSA DE MADRID = WEBSCRAPING
+BOLSA DE MADRID = WEBSCRAPPING
 - Se crea el código que toma los datos de una tabla de la web https://www.bolsamadrid.es/esp/aspx/Mercados/Precios.aspx?indice=ESI100000000
 - Estos datos obtenidos se guardan en un archivo CSV.
 - Desde este CSV se arma un data frame para mostrar los datos recolectados en una tabla. 
